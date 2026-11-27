@@ -12,3 +12,7 @@ npm-debug.log*
 
 # 🍎 OS 시스템 숨김 파일 (찌꺼기 파일 방지)
 .DS_Store
+.env.*
+!.env.example
+*.pem
+*.key
